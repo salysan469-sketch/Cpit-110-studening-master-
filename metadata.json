@@ -1,0 +1,6 @@
+{
+  "name": "CPIT 110 Mastery",
+  "description": "Theoretical final exam mastery platform for CPIT 110 (Problem Solving and Programming) covering Chapters 1–6 with all 144 original university MCQs, three-layer bilingual teaching, interactive code tracing, exam simulator, spaced repetition flashcards, and course-grounded AI tutor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

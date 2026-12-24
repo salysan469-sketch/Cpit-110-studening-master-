@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CPIT 110 Mastery — Theoretical Exam Preparation</title>
+    <meta name="description" content="Theoretical final exam mastery platform for CPIT 110 (Problem Solving and Programming) covering Chapters 1–6 with all 144 original university MCQs, three-layer bilingual teaching, interactive code tracing, exam simulator, spaced repetition flashcards, and course-grounded AI tutor." />
+    <meta property="og:title" content="CPIT 110 Mastery — Theoretical Exam Preparation" />
+    <meta property="og:description" content="Master CPIT 110 Chapters 1–6 for the theoretical final exam with bilingual EN/AR explanations, 144 original university MCQs, step-by-step code tracing, and realistic mock exams." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('cpit110_theme');
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          }
+          var dir = localStorage.getItem('cpit110_dir');
+          if (dir === 'rtl') {
+            document.documentElement.setAttribute('dir', 'rtl');
+            document.documentElement.setAttribute('lang', 'ar');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-light-background dark:bg-dark-background text-light-on-surface dark:text-dark-on-surface font-body antialiased selection:bg-primary-soft selection:text-light-primary">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
